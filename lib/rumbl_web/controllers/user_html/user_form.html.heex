@@ -1,0 +1,15 @@
+<div :if={@changeset.action} class="alert alert-error my-4">
+  <p>Oops, something went wrong! Please check the errors below.</p>
+</div>
+
+<.form :let={f} for={@changeset} action={@action}>
+  <div>
+    <.input field={f[:name]} type="text" placeholder="Name" />
+  </div>
+  <div>
+    <.input field={f[:username]} type="text" placeholder="Username" />
+  </div>
+  <div>
+    <.button type="submit">{@submit_label}</.button>
+  </div>
+</.form>

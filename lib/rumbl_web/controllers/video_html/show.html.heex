@@ -1,0 +1,20 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold">Vídeo {@video.id}</h1>
+  <ul class="space-y-1">
+    <li><strong>ID:</strong> {@video.id}</li>
+    <li><strong>Título:</strong> {@video.title}</li>
+    <li>
+      <strong>URL:</strong>
+      <a href={@video.url} target="_blank" class="link">[link para vídeo]</a>
+    </li>
+  </ul>
+  <a
+    href={@video.url}
+    target="_blank"
+    class="flex aspect-video w-full items-center justify-center rounded-box bg-base-300"
+    aria-label="Assistir vídeo"
+  >
+    <.icon name="hero-play-circle" class="size-16 opacity-70" />
+  </a>
+  <.link navigate={~p"/videos"} class="link">&larr; Voltar para a lista</.link>
+</Layouts.app>
